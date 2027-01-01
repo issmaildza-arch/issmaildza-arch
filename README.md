@@ -1,16 +1,23 @@
-## Hi there 👋
+# Ismail Fredj
 
-<!--
-**issmaildza-arch/issmaildza-arch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Designer, video editor, and marketer from M'Sila, Algeria. I help brands and traders turn attention into customers with design, short video, and advertising that speaks the customer's language.
 
-Here are some ideas to get you started:
+## What I do
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Design** — brand identities, social media carousels, posters
+- **Video editing** — educational reels, motion graphics, product videos
+- **Marketing** — Meta ads for traders and stores, from creative to campaign follow-up
+
+## Currently
+
+- Building **Ismail Designs** and publishing educational content for traders and creators
+- Open to remote work in design, video editing, and marketing
+
+## Find me
+
+- Behance: https://www.behance.net/c803dd97
+- X: [@ismail_fredj](https://x.com/ismail_fredj)
+
+## Open source
+
+I share practical resources for Arabic-speaking designers and creators — starting with Arabic carousel templates.
